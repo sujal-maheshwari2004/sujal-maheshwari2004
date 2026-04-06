@@ -1,104 +1,92 @@
-<!--
-  Hey there, I'm Sujal Maheshwari!
-  Thanks for checking out my GitHub README 👋
+# Sujal Maheshwari
 
-  Let's connect: https://linkedin.com/in/sujal-maheshwari
--->
+B.Tech CSE (AI & DS) · Graphic Era University, Dehradun
+Building intelligent systems across AI, LLMs, and full-stack web.
 
-![](https://capsule-render.vercel.app/api?type=waving&color=40C463&height=120&section=header)
-
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=30&duration=4500&pause=500&color=FFF&center=true&vCenter=true&width=500&lines=👋+Hi%2C+I'm+Sujal+Maheshwari!" alt="👋 Hi, I'm Sujal Maheshwari!" width="500">
-</div>
-
-## <div align="center">🔍 About Me</div>
-
-I’m **Sujal Maheshwari**, a pre-final year B.Tech CSE (AI & DS) student at **Graphic Era University**, Dehradun. I specialize in building intelligent systems that blend **AI**, **Generative AI**, and **Full Stack Web Development**.
-
-With national hackathon wins, patent contributions, and mentoring experience for over 130+ students, I’m on a mission to create real-world solutions powered by modern AI.
-
-Currently learning about **Agentic AI workflows with MCP**.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/sujal-maheshwari)
+[![GitHub](https://img.shields.io/badge/GitHub-121011?style=flat&logo=github&logoColor=white)](https://github.com/sujal-maheshwari2004)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://sujalmaheshwari.com)
+[![Email](https://img.shields.io/badge/Email-D44638?style=flat&logo=gmail&logoColor=white)](mailto:sujalmaheshwari07@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-8957E5?style=flat)](https://drive.google.com/file/d/1klFipYaA3P3XCyKrK61qYzWz9nH9m0vh/view?usp=drive_link)
 
 ---
 
-## <div align="center">🌐 Connect with Me</div>
+## Skills & Stack
 
-I'm currently open to **internships, research roles**, and **freelance work** in AI, LLMs, and Full Stack projects.
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/sujal-maheshwari/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://github.com/sujal-maheshwari2004" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-%23121011?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="mailto:sujalmaheshwari07@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-%23D44638?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</div>
+| Area | Technologies |
+|------|-------------|
+| **Languages** | Python, JavaScript, C/C++, SQL |
+| **AI / LLM** | LangChain, LangGraph, RAG, Fine-tuning, Prompt Engineering, OpenAI API, Whisper, GPT-4o |
+| **ML / Data** | PyTorch, Scikit-learn, ChromaDB, sentence-transformers, pandas, FAISS |
+| **Backend & Web** | FastAPI, Flask, Node.js, React, REST APIs, Streamlit |
+| **Databases** | PostgreSQL, MongoDB, Redis, SQL |
+| **Cloud & DevOps** | Azure AI Foundry, Azure VM, Docker, GitHub Actions, Prometheus, Grafana |
+| **Tools** | MCP, Power Automate, Copilot Studio, Git, Linux, Postman |
 
 ---
 
-### 📄 Employer?
+## Work Experience
 
-> <a href="https://drive.google.com/file/d/1sPE1ZCq3hZjEAtFX-Yer-frltM3hFJ2Q/view?usp=sharing" target="_blank">
->   <img src="https://img.shields.io/badge/Download_My_Resume-%238957E5?style=for-the-badge" alt="Download My Resume" />
-> </a>
+### AI Architect · STARTHACK.IO (Freelance)
+`Sept 2025 – Feb 2026` · Dehradun, Hybrid
+
+- Built parallel AI agents for automated code evaluation using LangGraph; cut latency from 7 min to 30 sec.
+- Architected a real-time voice-to-voice interview system using GPT Real-Time APIs with dynamic persona switching.
+- Designed RAG pipeline with repository indexing and AST chunking; improved retrieval accuracy from ~62% to ~86%.
+
+### AI Data Scientist Intern · Basal AI
+`May 2025 – Aug 2025` · Bengaluru, Remote
+
+- Built a parallelised Shopify scraper in Python; reduced compile time from 5+ hours to under 45 min across 130K+ records.
+- Fine-tuned GPT-4.1 on domain data via Azure AI Foundry; cut content generation turnaround from 3 days to 15 min at 96% accuracy.
+- Built Teams-integrated agents using Power Automate and Copilot Studio for analytics and automated reporting.
+- Configured CI/CD pipelines with GitHub Actions for AI inference service deployment.
+
+### LLM Engineer · Patent Work
+`Apr 2024 – Jul 2024` · App No: 202411035697
+
+- Built an NLP keyword-extraction chatbot using rule-based and statistical filtering on hospitality-domain data.
+- Fine-tuned GPT-2 on proprietary corpora and implemented a RAG pipeline for document-grounded responses.
 
 ---
 
-## <div align="center">🛠️ Skills & Tools</div>
+## Projects
 
-- **Languages**: Python, C/C++, JavaScript, SQL  
-- **AI/ML**: Scikit-learn, PyTorch, RAG Systems, GPT Fine-tuning  
-- **Frameworks**: FastAPI, Streamlit, Flask, ReactJS  
-- **Databases**: PostgreSQL, MongoDB, SQL  
-- **Cloud Platforms**: Azure AI Studio, Azure Data Lake, Azure Web Apps  
-- **Tools**: Git, Docker (basic), Postman, VS Code, FAISS  
+### [ToolStore](https://github.com/sujal-maheshwari2004)
+`Python` `ChromaDB` `sentence-transformers` `MCP` `AST`
+
+Automatic MCP server builder. Takes plain-English tool descriptions, runs semantic search and cross-encoder reranking over a vector index, clones matched repositories, performs static AST security scanning, and synthesises a single runnable MCP server. Achieved 100% build accuracy and AST validity across 32,767 evaluated subsets.
+
+### [PeakPulse](https://github.com/sujal-maheshwari2004)
+`FastAPI` `LangGraph` `GPT-4o-mini` `React` `Zustand` `Recharts`
+
+Customer support intelligence platform for e-commerce brands. Runs incoming messages through a 3-node LangGraph pipeline (classify → route → resolve) with structured output. Deterministic routing layer handles escalation logic. Includes a rule-based keyword fallback (<5ms, $0 cost). Bulk endpoint processes 50 queries concurrently via asyncio.gather.
+
+### [NewsCheck](https://github.com/sujal-maheshwari2004)
+`FastAPI` `LangChain` `OpenAI Whisper` `React` `Docker` `Azure VM`
+
+End-to-end pipeline that ingests YouTube links, downloads audio via yt-dlp, transcribes with Whisper, and summarises with GPT-4 into five structured bullet points. Magic-link auth with JWT, per-user rate limiting, deployed on Azure VM behind a production FastAPI backend.
+
+### [MediMatch](https://github.com/sujal-maheshwari2004/MediMatch)
+`LLaMA 3.2` `Node.js` `Express` `NLP`
+
+AI organ transplant prioritization system using LLaMA 3.2 to rank patients by criticality based on parsed medical documents. Node.js/Express backend.
 
 ---
 
-## <div align="center">📜 Certifications</div>
+## Certifications
 
-- **DP-900**: Microsoft Azure Data Fundamentals  
-- **Generative AI Specialization** – AWS + DeepLearning.AI  
-- **Data Analytics** – IBM  
+- **DP-900** · Microsoft Azure Data Fundamentals
+- **Generative AI Specialization** · AWS + DeepLearning.AI
+- **Data Analytics** · IBM
 - **AWS Certified Cloud Practitioner**
 
 ---
 
-## <div align="center">🚀 Projects</div>
+## Achievements
 
-### 🧠 [MediMatch](https://github.com/sujal-maheshwari2004/MediMatch) – AI Organ Transplant Prioritization  
-Built using LLaMA 3.2 and Node.js/Express backend to rank patients by criticality based on parsed medical documents.
-
-### 📽️ [NoteStream](https://github.com/sujal-maheshwari2004/NoteStream) – YouTube Transcript Summarizer  
-Streamlit-based summarizer that chunks and formats transcript into clean, readable Markdown notes.
-
----
-
-## <div align="center">🏆 Hackathons</div>
-
-- 🥇 **Smart India Hackathon** – AI for Smart Education  
-- 🏅 **Walmart Sparkathon** – Shipping Failure Prediction using SHAP & ML  
-- 🤖 Built multiple AI Assistants for medical NLP, document parsing, and chatbot interfaces  
-
----
-
-## <div align="center">💻 GitHub Stats</div>
-
-<table align="center" width="100%" style="border: 0;">
-  <tr>
-    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sujal-maheshwari2004&theme=github_dark" alt="GitHub Summary" /></td>
-  </tr>
-</table>
-
-<table align="center" width="100%" style="border: 0;">
-  <tr>
-    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sujal-maheshwari2004&theme=github_dark" alt="GitHub Stats" /></td>
-    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sujal-maheshwari2004&theme=github_dark" alt="Productive Time" /></td>
-    <td><img src="https://github-readme-stats.vercel.app/api/top-langs?username=sujal-maheshwari2004&layout=compact&theme=github_dark&border_color=2E343B&border_radius=6&title_color=0366D6&langs_count=10" alt="Top Languages" /></td>
-  </tr>
-</table>
-
-![](https://capsule-render.vercel.app/api?type=waving&color=40C463&height=120&section=footer)
+- 🥇 Smart India Hackathon — 1st place (College level)· AI for Smart Education
+- 🏅 Walmart Sparkathon finalist · Shipping Failure Prediction using SHAP & ML
+- 📄 Patent contributor · Namaste-Enabled Service Robot for Hospitality Industry
+- 👨‍🏫 Mentored 130+ students
+- 🔭 Currently exploring Agentic AI workflows with MCP
