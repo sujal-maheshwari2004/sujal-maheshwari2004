@@ -8,7 +8,7 @@
 
 <br/>
 
-<img src="assets/terminal.svg" alt="Animated terminal: whoami, agent status, forecast serving and a Priompt cache hit" width="100%" />
+<img src="assets/terminal.svg" alt="Animated terminal showing benchmark results for DriftGuard, Priompt, librarian-press and ToolStore" width="100%" />
 
 <br/>
 
@@ -24,7 +24,7 @@
 
 <div align="center">
 
-[Priompt](https://github.com/priompt) ([docs](https://docs.priompt.com)) &nbsp;|&nbsp; [Librarian](https://huggingface.co/MaheshwariSujal/librarian-base-130m) ([docs](https://librarian-press-docs.vercel.app/), [PyPI](https://pypi.org/project/librarian-press/)) &nbsp;|&nbsp; [DriftGuard](https://github.com/sujal-maheshwari2004/DriftGuard) ([docs](https://drift-guard-ai-docs.vercel.app/), [PyPI](https://pypi.org/project/driftguard-ai/)) &nbsp;|&nbsp; [ToolStore](https://github.com/sujal-maheshwari2004/ToolStore) ([docs](https://tool-store-py-docs.vercel.app/), [PyPI](https://pypi.org/project/toolstorepy/))
+[Priompt](https://github.com/priompt) ([docs](https://docs.priompt.com)) &nbsp;|&nbsp; [Librarian](https://huggingface.co/MaheshwariSujal/librarian-base-130m) ([docs](https://librarian-press-docs.vercel.app/), [PyPI](https://pypi.org/project/librarian-press/)) &nbsp;|&nbsp; [DriftGuard](https://github.com/sujal-maheshwari2004/DriftGuard) ([docs](https://drift-guard-ai-docs.vercel.app/), [PyPI](https://pypi.org/project/driftguard-ai/)) &nbsp;|&nbsp; [ToolStore](https://github.com/sujal-maheshwari2004/ToolStore) ([docs](https://tool-store-py-docs.vercel.app/), [PyPI](https://pypi.org/project/toolstorepy/)) &nbsp;|&nbsp; [Coven](https://github.com/sujal-maheshwari2004/coven) ([PyPI](https://pypi.org/project/coven-ai/)) &nbsp;|&nbsp; [Bot Street](https://bot-street-terminal-957519594640.us-central1.run.app/)
 
 </div>
 
